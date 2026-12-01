@@ -1,5 +1,3 @@
-## Hi, I'm Clark
-
 I'm a computer science student at the University of Alabama (Honors College, class of 2029). I mostly build web apps and iOS apps, and I use Claude Code for a lot of my development.
 
 Some things I've worked on:
