@@ -4,7 +4,7 @@ Some things I've worked on:
 
 - [Called](https://called.market), a social prediction app where you post a call and other people pick a side. I co-founded it.
 - A real-time multiplayer game site, built with React, Node and Socket.IO.
-- Jarvis, a web app I use to run Claude Code from my phone.
+- Atlas, a web app I use to run Claude Code from my phone.
 - U-Move, an iOS app for booking movers, built with SwiftUI and Firebase.
 
 I mostly write TypeScript, Python and Swift.
