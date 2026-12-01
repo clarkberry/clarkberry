@@ -1,15 +1,14 @@
-### Hi, I'm Clark 👋
+## Hi, I'm Clark
 
-Computer Science student at **The University of Alabama** (Honors College, Class of 2029).
-I build full-stack web and iOS products, using AI-assisted development with Claude Code.
+I'm a computer science student at the University of Alabama (Honors College, class of 2029). I mostly build web apps and iOS apps, and I use Claude Code for a lot of my development.
 
-**What I'm working on**
+Some things I've worked on:
 
-- **[Called](https://called.market)**, co-founder. A social forecasting app: post a call, others pick a side, an LLM judge settles it from web sources. Next.js, Express, PostgreSQL, USDC on Base and Solana.
-- **Real-time multiplayer web platform**, co-founder. React and TypeScript on Vercel, Express and Socket.IO on Railway, server-authoritative game state in PostgreSQL.
-- **Jarvis**, a mobile-first web app for running a command-line AI coding agent on a remote machine, with sandboxed parallel workspaces on git worktrees.
-- **U-Move**, co-founder. A Swift and SwiftUI service marketplace on Firebase and Stripe.
+- [Called](https://called.market), a social prediction app where you post a call and other people pick a side. I co-founded it.
+- A real-time multiplayer game site, built with React, Node and Socket.IO.
+- Jarvis, a web app I use to run Claude Code from my phone.
+- U-Move, an iOS app for booking movers, built with SwiftUI and Firebase.
 
-**Stack:** TypeScript, JavaScript, Python, Swift, SQL, React, Next.js, Node.js, Express, PostgreSQL, Redis, Socket.IO, Firebase
+I mostly write TypeScript, Python and Swift.
 
-Most of my work lives in private repositories, which is why the contribution graph is busier than the repo list.
+Most of my code is in private repos.
